@@ -41,3 +41,7 @@ jobs:
       - name: Run project
         shell: bash
         run: dotnet run --project "$https://github.com/keicam-svg/warp-lab01-hello-workshop" --configuration Release --no-build
+
+        - name: Check repository structure
+        shell: bash
+        run: bash scripts/check-repository.sh "$PROJECT_PATH"
